@@ -1,0 +1,13 @@
+~$*
+*.tmp
+Thumbs.db
+desktop.ini
+*.log
+*.bak
+*.cache
+.env
+secrets.txt
+*.key
+*.pem
+bin/
+obj/
